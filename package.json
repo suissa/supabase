@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "private": true,
   "scripts": {
-    "preinstall": "npx only-allow pnpm",
+    "preinstall": "node preinstall.js",
     "build": "turbo run build",
     "build:cms": "turbo run build --filter=cms --parallel",
     "build:studio": "turbo run build --filter=studio",
@@ -71,12 +71,21 @@
       "@redocly/respect-core>form-data": "^4.0.4",
       "tmp": "^0.2.4"
     },
-    "neverBuiltDependencies": ["libpg-query"]
+    "neverBuiltDependencies": [
+      "libpg-query"
+    ]
   },
   "engines": {
     "pnpm": ">=9",
     "node": ">=22"
   },
-  "keywords": ["postgres", "firebase", "storage", "functions", "database", "auth"],
+  "keywords": [
+    "postgres",
+    "firebase",
+    "storage",
+    "functions",
+    "database",
+    "auth"
+  ],
   "packageManager": "pnpm@9.15.5"
 }
